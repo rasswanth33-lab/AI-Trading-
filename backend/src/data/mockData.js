@@ -1,0 +1,131 @@
+export const mockNews = [
+  {
+    id: 'news-1',
+    headline: 'Central bank rhetoric turns cautious as bond yields ease',
+    summary: 'Cooling yields improve conditions for risk assets, but policymakers remain data-dependent.',
+    impact: 'Bullish',
+    region: 'Global',
+    sentimentScore: 0.68,
+    publishedAt: '2026-03-21T09:15:00Z',
+  },
+  {
+    id: 'news-2',
+    headline: 'Energy supply concerns keep commodity traders alert',
+    summary: 'Persistent supply constraints support gold and selective energy-linked currencies.',
+    impact: 'Neutral',
+    region: 'Europe',
+    sentimentScore: 0.12,
+    publishedAt: '2026-03-21T08:20:00Z',
+  },
+  {
+    id: 'news-3',
+    headline: 'Asian equities rebound after stronger export data',
+    summary: 'Risk appetite improves while traders watch for follow-through in major crypto pairs.',
+    impact: 'Bullish',
+    region: 'Asia',
+    sentimentScore: 0.57,
+    publishedAt: '2026-03-21T07:45:00Z',
+  },
+];
+
+export const mockMarkets = [
+  {
+    asset: 'BTCUSDT',
+    label: 'Bitcoin',
+    category: 'Crypto',
+    price: 68420,
+    change24h: 2.34,
+    volume24h: 32900000000,
+    rsi: 61,
+    macdHistogram: 112,
+    support: 67200,
+    resistance: 69850,
+    trend: 'bullish',
+  },
+  {
+    asset: 'ETHUSDT',
+    label: 'Ethereum',
+    category: 'Crypto',
+    price: 3625,
+    change24h: 1.48,
+    volume24h: 18100000000,
+    rsi: 58,
+    macdHistogram: 76,
+    support: 3540,
+    resistance: 3710,
+    trend: 'bullish',
+  },
+  {
+    asset: 'XAUUSD',
+    label: 'Gold',
+    category: 'Commodity',
+    price: 2198,
+    change24h: 0.91,
+    volume24h: 0,
+    rsi: 55,
+    macdHistogram: 21,
+    support: 2179,
+    resistance: 2218,
+    trend: 'bullish',
+  },
+  {
+    asset: 'EURUSD',
+    label: 'Euro / US Dollar',
+    category: 'Forex',
+    price: 1.0942,
+    change24h: -0.32,
+    volume24h: 0,
+    rsi: 43,
+    macdHistogram: -9,
+    support: 1.0915,
+    resistance: 1.098,
+    trend: 'bearish',
+  },
+  {
+    asset: 'NIFTY',
+    label: 'NIFTY 50',
+    category: 'Index',
+    price: 22480,
+    change24h: 1.12,
+    volume24h: 0,
+    rsi: 64,
+    macdHistogram: 39,
+    support: 22240,
+    resistance: 22620,
+    trend: 'bullish',
+  },
+];
+
+export const mockUsers = [
+  {
+    id: 'user-demo',
+    name: 'Demo Trader',
+    email: 'demo@aitrading.app',
+  },
+];
+
+export const mockSavedTrades = [
+  {
+    id: 'trade-1',
+    asset: 'BTCUSDT',
+    direction: 'Buy',
+    entry: 68120,
+    stopLoss: 67380,
+    takeProfits: [69250, 69840],
+    confidence: 78,
+    mode: 'swing',
+    status: 'Watching',
+    notes: 'Waiting for breakout retest above intraday resistance.',
+  },
+];
+
+export const mockJournalEntries = [
+  {
+    id: 'journal-1',
+    title: 'Stayed patient on BTC pullback',
+    mood: 'Disciplined',
+    performance: '+1.8R',
+    content: 'Allowed the higher timeframe structure to confirm before entering. Passed on lower-quality altcoin setups.',
+    createdAt: '2026-03-20T21:15:00Z',
+  },
+];
