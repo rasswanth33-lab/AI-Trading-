@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signal Terminal Pro</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="terminal-header">
+        <div>
+          <div class="title">⬡ SIGNAL TERMINAL PRO</div>
+          <div class="subtitle">NSE · CRYPTO · AI SIGNALS · LIVE</div>
+        </div>
+        <div class="header-right">
+          <span id="last-refresh" class="refresh-note">LOADING…</span>
+          <button id="refresh-btn">↻ REFRESH</button>
+        </div>
+      </header>
+
+      <nav id="tabs" class="tabs"></nav>
+
+      <main id="content"></main>
+    </div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

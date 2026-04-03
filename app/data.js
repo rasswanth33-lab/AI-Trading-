@@ -1,0 +1,127 @@
+export const marketSnapshots = [
+  {
+    asset: 'BTCUSDT',
+    label: 'Bitcoin',
+    category: 'Crypto',
+    price: 68420,
+    change24h: 2.34,
+    rsi: 61,
+    macdHistogram: 112,
+    support: 67200,
+    resistance: 69850,
+    trend: 'bullish',
+    series: [66100, 66550, 66880, 67120, 67040, 67450, 67820, 68110, 68420],
+  },
+  {
+    asset: 'ETHUSDT',
+    label: 'Ethereum',
+    category: 'Crypto',
+    price: 3625,
+    change24h: 1.48,
+    rsi: 58,
+    macdHistogram: 76,
+    support: 3540,
+    resistance: 3710,
+    trend: 'bullish',
+    series: [3480, 3505, 3520, 3550, 3575, 3590, 3605, 3610, 3625],
+  },
+  {
+    asset: 'XAUUSD',
+    label: 'Gold',
+    category: 'Commodity',
+    price: 2198,
+    change24h: 0.91,
+    rsi: 55,
+    macdHistogram: 21,
+    support: 2179,
+    resistance: 2218,
+    trend: 'bullish',
+    series: [2165, 2170, 2173, 2178, 2184, 2188, 2191, 2194, 2198],
+  },
+  {
+    asset: 'EURUSD',
+    label: 'Euro / US Dollar',
+    category: 'Forex',
+    price: 1.0942,
+    change24h: -0.32,
+    rsi: 43,
+    macdHistogram: -9,
+    support: 1.0915,
+    resistance: 1.098,
+    trend: 'bearish',
+    series: [1.102, 1.1004, 1.0998, 1.0986, 1.0979, 1.0968, 1.0956, 1.0949, 1.0942],
+  },
+  {
+    asset: 'NIFTY',
+    label: 'NIFTY 50',
+    category: 'Index',
+    price: 22480,
+    change24h: 1.12,
+    rsi: 64,
+    macdHistogram: 39,
+    support: 22240,
+    resistance: 22620,
+    trend: 'bullish',
+    series: [22120, 22180, 22210, 22290, 22340, 22390, 22420, 22445, 22480],
+  },
+];
+
+export const newsFeed = [
+  {
+    id: 'news-1',
+    headline: 'Cooling yields support risk appetite across crypto and equities',
+    summary: 'Lower rate pressure gives momentum assets room to extend if buyers defend intraday pullbacks.',
+    impact: 'Bullish',
+    region: 'Global',
+    sentimentScore: 0.68,
+    publishedAt: '2026-03-21T09:15:00Z',
+  },
+  {
+    id: 'news-2',
+    headline: 'Commodity desks stay alert as supply risks keep hedging demand firm',
+    summary: 'Gold remains supported while FX traders watch for defensive USD flows on geopolitical headlines.',
+    impact: 'Neutral',
+    region: 'Europe',
+    sentimentScore: 0.12,
+    publishedAt: '2026-03-21T08:20:00Z',
+  },
+  {
+    id: 'news-3',
+    headline: 'Asian growth data improves overnight sentiment for index futures',
+    summary: 'Improved export momentum lifts cyclical risk appetite but traders remain alert to failed breakouts.',
+    impact: 'Bullish',
+    region: 'Asia',
+    sentimentScore: 0.57,
+    publishedAt: '2026-03-21T07:45:00Z',
+  },
+];
+
+export const users = [
+  { id: 'user-demo', name: 'Demo Trader', email: 'demo@aitrading.app' },
+];
+
+export const savedTrades = [
+  {
+    id: 'trade-1',
+    asset: 'BTCUSDT',
+    direction: 'Buy',
+    entry: 68120,
+    stopLoss: 67380,
+    takeProfits: [69250, 69840],
+    confidence: 78,
+    mode: 'swing',
+    status: 'Watching',
+    notes: 'Watching for breakout retest and trend continuation above intraday structure.',
+  },
+];
+
+export const journalEntries = [
+  {
+    id: 'journal-1',
+    title: 'Stayed patient on BTC pullback',
+    mood: 'Disciplined',
+    performance: '+1.8R',
+    content: 'Allowed higher timeframe structure to confirm before entering. Avoided forcing low-quality altcoin setups.',
+    createdAt: '2026-03-20T21:15:00Z',
+  },
+];
